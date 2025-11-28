@@ -14,20 +14,32 @@ interface Model {
 }
 
 const AVAILABLE_MODELS: Model[] = [
-  // OpenAI models
+  // OpenAI models - o-series (Reasoning Models)
+  { id: 'o1', name: 'o1 (Reasoning)', provider: 'OpenAI' },
+  { id: 'o1-mini', name: 'o1 Mini (Reasoning)', provider: 'OpenAI' },
+  { id: 'o1-preview', name: 'o1 Preview', provider: 'OpenAI' },
+
+  // OpenAI models - GPT series
   { id: 'gpt-4o', name: 'GPT-4o', provider: 'OpenAI' },
   { id: 'gpt-4o-mini', name: 'GPT-4o Mini', provider: 'OpenAI' },
   { id: 'gpt-4-turbo', name: 'GPT-4 Turbo', provider: 'OpenAI' },
+  { id: 'gpt-4', name: 'GPT-4', provider: 'OpenAI' },
   { id: 'gpt-3.5-turbo', name: 'GPT-3.5 Turbo', provider: 'OpenAI' },
 
-  // Anthropic models
-  { id: 'claude-3-5-sonnet-20241022', name: 'Claude 3.5 Sonnet', provider: 'Anthropic' },
+  // Anthropic models (Claude 3.5 series - latest available)
+  { id: 'claude-3-5-sonnet-20241022', name: 'Claude 3.5 Sonnet (Latest)', provider: 'Anthropic' },
   { id: 'claude-3-5-haiku-20241022', name: 'Claude 3.5 Haiku', provider: 'Anthropic' },
   { id: 'claude-3-opus-20240229', name: 'Claude 3 Opus', provider: 'Anthropic' },
+  { id: 'claude-3-sonnet-20240229', name: 'Claude 3 Sonnet', provider: 'Anthropic' },
 
-  // Google models
-  { id: 'gemini-2.0-flash-exp', name: 'Gemini 2.0 Flash', provider: 'Google' },
+  // Google models - Gemini 2.0 series
+  { id: 'gemini-2.0-flash-exp', name: 'Gemini 2.0 Flash (Experimental)', provider: 'Google' },
+  { id: 'gemini-exp-1206', name: 'Gemini Exp 1206', provider: 'Google' },
+
+  // Google models - Gemini 1.5 series
+  { id: 'gemini-1.5-pro-latest', name: 'Gemini 1.5 Pro (Latest)', provider: 'Google' },
   { id: 'gemini-1.5-pro', name: 'Gemini 1.5 Pro', provider: 'Google' },
+  { id: 'gemini-1.5-flash-latest', name: 'Gemini 1.5 Flash (Latest)', provider: 'Google' },
   { id: 'gemini-1.5-flash', name: 'Gemini 1.5 Flash', provider: 'Google' },
 ];
 

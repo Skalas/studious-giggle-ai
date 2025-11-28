@@ -4,10 +4,16 @@ A modern web application that allows you to chat with multiple AI models (ChatGP
 
 ## Features
 
-- **Multiple AI Models**: Support for top AI models including:
-  - OpenAI: GPT-4o, GPT-4o Mini, GPT-4 Turbo, GPT-3.5 Turbo
-  - Anthropic: Claude 3.5 Sonnet, Claude 3.5 Haiku, Claude 3 Opus
-  - Google: Gemini 2.0 Flash, Gemini 1.5 Pro, Gemini 1.5 Flash
+- **Multiple AI Models**: Support for the latest AI models including:
+  - **OpenAI**:
+    - o-series (Reasoning Models): o1, o1-mini, o1-preview
+    - GPT series: GPT-4o, GPT-4o Mini, GPT-4 Turbo, GPT-4, GPT-3.5 Turbo
+  - **Anthropic**:
+    - Claude 3.5 Sonnet (Latest), Claude 3.5 Haiku
+    - Claude 3 Opus, Claude 3 Sonnet
+  - **Google**:
+    - Gemini 2.0 Flash (Experimental), Gemini Exp 1206
+    - Gemini 1.5 Pro (Latest), Gemini 1.5 Flash (Latest)
 
 - **Seamless Model Switching**: Switch between models without losing your conversation context
 - **Streaming Responses**: Real-time streaming for all AI models

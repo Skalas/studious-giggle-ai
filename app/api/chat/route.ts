@@ -60,8 +60,8 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // OpenAI (ChatGPT) models
-    if (model.startsWith('gpt-')) {
+    // OpenAI models (GPT and o-series)
+    if (model.startsWith('gpt-') || model.startsWith('o1') || model.startsWith('o-')) {
       const openai = getOpenAI();
       const stream = await openai.chat.completions.create({
         model: model,
